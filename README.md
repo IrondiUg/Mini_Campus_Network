@@ -11,6 +11,10 @@ Designed and implemented a secure mini campus network with ICT as the central co
 - Controlled student access to study materials and web services through the e-library
 - Wireless network security implemented for staff and student connectivity
 
+## Tools Needed
+Cisco paket tracer
+- download from:  https://www.netacad.com/resources/lab-downloads?courseLang=en-US
+
 ## Screenshots
 ![Screenshot 2025-12-22 204057](https://github.com/user-attachments/assets/ba53ab44-3d4e-4bd8-b656-15b6a4f370d4)
 ![Screenshot 2025-12-22 191304](https://github.com/user-attachments/assets/b04cfec8-0109-40c5-9ff8-75a7a4cf023e)
