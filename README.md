@@ -10,3 +10,5 @@ Designed and implemented a secure mini campus network with ICT as the central co
 - Secure access to departmental file servers with no cross-department access by default
 - Controlled student access to study materials and web services through the e-library
 - Wireless network security implemented for staff and student connectivity
+
+## Video Demo
