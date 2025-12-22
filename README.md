@@ -15,4 +15,7 @@ Designed and implemented a secure mini campus network with ICT as the central co
 ![Screenshot 2025-12-22 204057](https://github.com/user-attachments/assets/ba53ab44-3d4e-4bd8-b656-15b6a4f370d4)
 ![Screenshot 2025-12-22 191304](https://github.com/user-attachments/assets/b04cfec8-0109-40c5-9ff8-75a7a4cf023e)
 ![Screenshot 2025-12-22 191532](https://github.com/user-attachments/assets/1e8d515b-d17c-4594-bee9-72d8aea96d86)
+![Screenshot 2025-12-22 213247](https://github.com/user-attachments/assets/a6d964da-acf5-45ea-9fea-b1416e98e386)
+![Screenshot 2025-12-22 213430](https://github.com/user-attachments/assets/9ea3f84a-4228-4b6a-af63-1ac15d6bd07a)
+![Screenshot 2025-12-22 213737](https://github.com/user-attachments/assets/87e647e6-cef6-4cba-adca-b9402a3e1b2b)
 
